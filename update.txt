@@ -1,6 +1,6 @@
 {
   "enabled": true,
-  "version": "1.1.0",
+  "version": "1.1.1",
   "required": true,
   "downloadUrl": "https://t.me/your_channel/123",
   "title": "Доступно обновление!",
